@@ -1,0 +1,12 @@
+{
+  "servers": [
+    { "ip": "192.168.1.2", "port": 5555 },
+    { "ip": "172.24.53.179", "port": 5555 },
+    { "ip": "172.24.53.210", "port": 5555 }
+  ],
+  "proxyPort": 5555,
+  "proxyIp": "192.168.1.2",
+  "healthCheckInterval": 5000,
+  "healthCheckTimeout": 1000,
+  "maxFailedChecks": 3
+}
